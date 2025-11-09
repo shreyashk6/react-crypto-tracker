@@ -113,7 +113,10 @@ export default function CoinsTable() {
                         fontFamily: "Montserrat",
                       }}
                       key={head}
-                      align={head === "Coin" ? "" : "right"}
+                      
+                      // align={head === "Coin" ? "" : "right"}
+                      align={head === "Coin" ? "left" : "right"}
+
                     >
                       {head}
                     </TableCell>
@@ -193,7 +196,9 @@ export default function CoinsTable() {
 
         {/* Comes from @material-ui/lab */}
         <Pagination
-          count={(handleSearch()?.length / 10).toFixed(0)}
+          // count={(handleSearch()?.length / 10).toFixed(0)}
+          count={Number((handleSearch()?.length / 10).toFixed(0))}
+
           style={{
             padding: 20,
             width: "100%",

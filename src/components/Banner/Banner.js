@@ -2,6 +2,8 @@ import { Container, makeStyles, Typography } from "@material-ui/core";
 import Carousel from "./Carousel";
 
 const useStyles = makeStyles((theme) => ({
+
+  // backgroundImage: "url(./banner2.jpg)",
   banner: {
     backgroundImage: "url(./banner2.jpg)",
   },
@@ -32,6 +34,7 @@ function Banner() {
   return (
     <div className={classes.banner}>
       <Container className={classes.bannerContent}>
+        {/* tagline here  */}
         <div className={classes.tagline}>
           <Typography
             variant="h2"
@@ -41,6 +44,7 @@ function Banner() {
               fontFamily: "Montserrat",
             }}
           >
+            {/* CHANGE NAME HERE OF THE BANNER */}
             Crypto Hunter
           </Typography>
           <Typography

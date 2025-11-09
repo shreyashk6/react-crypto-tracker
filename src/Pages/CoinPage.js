@@ -44,11 +44,47 @@ const CoinPage = () => {
       marginTop: 25,
       borderRight: "2px solid grey",
     },
-    heading: {
-      fontWeight: "bold",
-      marginBottom: 20,
-      fontFamily: "Montserrat",
-    },
+heading: {
+  position: "relative",
+  fontWeight: "bold",
+  marginBottom: 10,
+  fontFamily: "Montserrat",
+  backgroundColor: "black",       
+  color: "#EEBC1D",               
+  padding: "10px 20px",
+  border: "1px solid #EEBC1D",    
+  borderRadius: 5,
+  textAlign: "center",
+  overflow: "hidden",             
+  transition: "color 0.3s ease-in-out",
+  cursor: "pointer",
+  zIndex: 1,
+
+  "&::after": {
+    content: '""',
+    position: "absolute",
+    top: 0,
+    left: 0,
+    width: "100%",
+    height: "100%",
+    backgroundColor: "#EEBC1D",   
+    zIndex: -1,
+    transform: "scaleX(0)",
+    transformOrigin: "left",
+    borderRadius: 5,
+  },
+
+  "&:hover::after": {
+    transform: "scaleX(1)",       
+  },
+
+  "&:hover": {
+    color: "black",               
+  }
+},
+
+
+
     description: {
       width: "100%",
       fontFamily: "Montserrat",
